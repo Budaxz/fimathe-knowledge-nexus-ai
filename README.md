@@ -44,8 +44,6 @@
 
  Para interagir com o mentor digital:
 
- Acesse o link oficial do projeto: [COLE_AQUI_O_LINK_DO_SEU_NOTEBOOK]
-
  Utilize o chat para validar suas marcações ou tirar dúvidas teóricas.
 
  Exemplos de comandos:
